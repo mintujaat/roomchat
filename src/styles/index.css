@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  background: linear-gradient(120deg, #0b1d3a, #09202b, #0e2f52);
+  background-size: 200% 200%;
+  animation: bgMove 12s ease infinite;
+  font-family: Inter, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+@keyframes bgMove {
+  0% {
+    background-position: 0% 30%;
+  }
+  50% {
+    background-position: 100% 70%;
+  }
+  100% {
+    background-position: 0% 30%;
+  }
+}
+
+.main-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.card {
+  width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.dashboard-glass {
+  width: 92%;
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.dash-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.dash-btn-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-btn {
+  padding: 12px;
+  background: rgba(0, 150, 255, 0.5);
+  border-radius: 12px;
+  border: none;
+  color: white;
+  font-size: 16px;
+}
+
+.room-list-title {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.room-card {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.08);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.room-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.small-btn {
+  padding: 6px 10px;
+  background: rgba(0, 150, 255, 0.45);
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: rgba(255,60,60,0.5);
+  border: none;
+  border-radius: 12px;
+  color: white;
+}

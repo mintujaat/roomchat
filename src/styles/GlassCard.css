@@ -1,0 +1,240 @@
+.glass-card {
+  width: 90%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px) saturate(160%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  text-align: left;
+  color: white;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+.sub {
+  margin-top: 4px;
+  color: #d0d0d0;
+  font-size: 14px;
+}
+
+.form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+input {
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  margin-top: 10px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #63a4ff, #4787ff);
+  color: white;
+  cursor: pointer;
+}
+
+.switch {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.switch span {
+  color: cyan;
+  cursor: pointer;
+}
+
+.uid-box {
+  margin-top: 14px;
+  padding: 12px;
+  background: rgba(255,255,255,0.16);
+  border-radius: 12px;
+  font-size: 13px;
+}
+.uid-box strong {
+  color: #00ffff;
+}
+.dashboard-glass {
+  width: 92%;
+  max-width: 420px;
+  margin: auto;
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: white;
+}
+
+.dash-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.dash-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.dash-btn-area {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.dash-btn {
+  padding: 12px;
+  background: rgba(0, 150, 255, 0.4);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  backdrop-filter: blur(7px);
+}
+.dash-btn:hover {
+  background: rgba(0, 150, 255, 0.6);
+}
+
+.room-list-title {
+  margin-top: 20px;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.room-card {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.08);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  backdrop-filter: blur(7px);
+}
+
+.room-name {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.room-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.small-btn {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(0, 150, 255, 0.4);
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 60, 60, 0.5);
+  color: white;
+  cursor: pointer;
+}
+.logout-btn:hover {
+  background: rgba(255, 60, 60, 0.7);
+}
+.dashboard-glass {
+  width: 92%;
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.dash-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.dash-btn-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-btn {
+  padding: 12px;
+  background: rgba(0, 150, 255, 0.5);
+  border-radius: 12px;
+  border: none;
+  color: white;
+  font-size: 16px;
+}
+
+.room-list-title {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.room-card {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.08);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.room-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.small-btn {
+  padding: 6px 10px;
+  background: rgba(0, 150, 255, 0.45);
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: rgba(255,60,60,0.5);
+  border: none;
+  border-radius: 12px;
+  color: white;
+}
+.logout-btn:hover {
+  background: rgba(255,60,60,0.7);
+}
